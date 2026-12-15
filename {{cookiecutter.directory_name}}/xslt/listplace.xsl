@@ -13,6 +13,7 @@
     <xsl:import href="./partials/blockquote.xsl"/>
     <xsl:import href="./partials/zotero.xsl"/>
     <xsl:import href="./partials/datatables_import.xsl"/>
+    <xsl:import href="./partials/entity_detail_view_heading.xsl"/>
     <xsl:output encoding="UTF-8" media-type="text/html" method="html" version="5.0" indent="yes" omit-xml-declaration="yes"/>
 
 
@@ -147,9 +148,9 @@
                                 </ol>
                             </nav>
                             <div class="container">
-                                <h1>
-                                    <xsl:value-of select="$name"/>
-                                </h1>
+                                <xsl:call-template name="entityHeader">
+                                    <xsl:with-param name="entityTitle" select="$name"/>
+                                </xsl:call-template> <!-- needs `uv run pyscripts/entities2xml.py` -->
                                 <xsl:call-template name="place_detail"/>
                                 <xsl:if test="./tei:location/tei:geo">
                                     <div id="map_detail"/>
