@@ -6,6 +6,7 @@ const lngs = {
 
 const rerender = () => {
   $('body').localize();
+  document.documentElement.lang = i18next.resolvedLanguage;
 }
 
 $(function () {
