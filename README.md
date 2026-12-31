@@ -83,7 +83,7 @@ Previouse versions of DSE-Static-Cookiecutter shipped with an option to implemen
 * [Die große Transformation](https://gtrans.acdh.oeaw.ac.at)
 * [Mächtekongresse 1818–1822](https://maechtekongresse.acdh.oeaw.ac.at)
 * [Josef Staribacher: Tagebücher](https://staribacher.acdh.oeaw.ac.at)
-* Paul Tillich: Korrespondenz 1886–1933 (ongoing)
+* [Paul Tillich: Korrespondenz 1886–1933](https://tillich-briefe.acdh.oeaw.ac.at) (ongoing)
 * [Religion and Culture by Paul Tillich](https://tillich-lectures.acdh-dev.oeaw.ac.at) (ongoing)
 * [Das erste Wiener Merkantilprotokoll](https://wmp1.acdh.oeaw.ac.at)
   
@@ -104,7 +104,7 @@ Previouse versions of DSE-Static-Cookiecutter shipped with an option to implemen
 * [Die Protokolle des österreichischen Kabinettsrates 1919–1920](https://krp-project.github.io/krp-static/) (ongoing)
 * [Digitale Edition des Tagebuchs von Max Kalbeck (1896–1897)](https://max-kalbeck.github.io/kalbeck-tagebuch-static-dev/) (ongoing)
 * Leopold I. Korrespondenz (ongoing)
-* Digitale Karl Kraus Bibliographie (ongoing)
+* [Digitale Karl Kraus Bibliographie](https://kb.acdh-dev.oeaw.ac.at) (ongoing)
 * Letters 1916 (conversion to static)
 * Die Ministerratsprotokolle 1848–1918 (conversion to static)
 
